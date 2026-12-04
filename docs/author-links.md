@@ -26,3 +26,4 @@ Follow-up searches included LinkedIn, paper/project sources, and author affiliat
 - Zonglin Di uses [LinkedIn](https://www.linkedin.com/in/zonglin-di-674a97294/), cross-checked against his UCSC identity on the [Makeability Lab profile](https://makeabilitylab.cs.washington.edu/member/zonglindi/).
 - Chun Liu uses his [Tongji Surveying and Geo-informatics faculty profile](https://celiang.tongji.edu.cn/info/1300/2394.htm).
 - Seed1.5-Thinking retains its collective ByteDance Seed credit, linked to the team's official website, with Tao Sun separately linked within “including”.
+- [CodecMem project](https://research.nvidia.com/labs/amri/projects/codecmem/) (checked December 4, 2026): author links for Chao Liu, Julius Berner, Ying Shen, Tianye Li, Amrita Mazumdar, Haithem Turki, Gordon Wetzstein, Shalini De Mello and Alex Trevithick. Rafał Karp and Enting Liu have no link on the project page and stay plain text.
