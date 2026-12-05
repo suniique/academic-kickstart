@@ -60,6 +60,8 @@ research:
     papers:
       - title: ARC
         url: /publication/arc2026/
+      - title: CodecMem
+        url: /publication/codecmem2026/
       - title: Energy-based Compositional Diffusion Planning
         url: https://github.com/GradientSpaces/ECD
       - title: AssembleNIST

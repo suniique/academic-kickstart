@@ -8,10 +8,13 @@ Reviewed September 15, 2026. Edit `data/author_links.yaml` to maintain links for
 - **Luca Daniel Sieber (ICML 2022):** [OpenReview profile](https://openreview.net/profile?id=~Luca_Sieber1) matches ETH education and uncertainty research, but its LinkedIn destination could not be retrieved. Please supply the preferred URL.
 - **Pengyu Che (CVPR 2019):** no confidently matched personal homepage or LinkedIn profile found.
 - **Wenxiang Yang (CVPRW 2018):** name corrected with Tao's confirmation, consistent with the [official proceedings](https://openaccess.thecvf.com/content_cvpr_2018_workshops/w4/html/Sun_Stacked_U-Nets_With_CVPR_2018_paper.html). A homepage/LinkedIn URL is still needed.
+- **Rafał Karp and Enting Liu (CodecMem):** the project page lists both without a link, so they render as plain text.
 
 Follow-up searches included LinkedIn, paper/project sources, and author affiliations. No verified direct LinkedIn URLs were recovered for Yuxuan Wang, Luca Daniel Sieber, or Pengyu Che. Luca's OpenReview page/API requires browser verification; its LinkedIn destination could not be read. Do not substitute namesake profiles or LinkedIn search/directory pages.
 
 ## Matching sources
+
+- CodecMem authors (checked December 4, 2026): links for Chao Liu, Julius Berner, Ying Shen, Tianye Li, Amrita Mazumdar, Haithem Turki, Gordon Wetzstein, Shalini De Mello, and Alex Trevithick are taken from the [CodecMem project page](https://research.nvidia.com/labs/amri/projects/codecmem/). Liyuan Zhu, Tao Sun, Shengyu Huang, and Iro Armeni retain their existing links, which match the project page.
 
 - ARC authors (checked October 8, 2026): [Gokul Puthumanaillam](https://gokulp01.github.io/), [Elie Aljalbout](https://eliealjalbout.github.io/), [Moritz Reuss](https://mbreuss.github.io/), [Zhaoshuo Li](https://mli0603.github.io/), [Ankit Goyal](https://imankgoyal.github.io/), and [Jenai Xuning Yang](https://www.xuningyang.com/) use their personal research homepages; [Fabio Ramos](https://research.nvidia.com/person/fabio-ramos) uses his NVIDIA research profile. Tao Sun retains his existing homepage link. Zhaoshuo Li's homepage uses the name Max Zhaoshuo Li, consistent with his [NVIDIA profile](https://research.nvidia.com/person/max-zhaoshuo-li).
 
