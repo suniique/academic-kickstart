@@ -88,7 +88,7 @@
         {{ $students := site.Data.homepage.supervision }}
         {{ if not $preview }}{{ $students = where $students "public" true }}{{ end }}
         {{ if $students }}<h2 class="supervision-title">Supervision</h2>
-        <ul class="supervision">{{ range $students }}<li><div><a href="{{ .url }}">{{ .name }}</a>{{ with .period }}<span class="supervision-period">({{ . }})</span>{{ end }}</div><span>{{ .note | markdownify }}</span></li>{{ end }}</ul>{{ end }}
+        <ul class="supervision">{{ range $students }}<li><div>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .period }}<span class="supervision-period">({{ . }})</span>{{ end }}</div><span>{{ .note | markdownify }}</span></li>{{ end }}</ul>{{ end }}
       </div>
       <div class="resources"><h2>Open resources</h2><p>Lecture notes from my time at ETH Zurich.</p>{{ range where site.RegularPages "Section" "project" }}<a class="resource-link" href="{{ .Params.external_link }}">{{ .Title }}<span aria-hidden="true">↗</span></a>{{ end }}</div>
     </section>

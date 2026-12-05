@@ -78,3 +78,8 @@ supervision:
     period: 2025–now
     public: true
     note: "M.Sc. student at ETH Zurich"
+  - name: Brian Zheng
+    url: https://www.brianzheng.ai/projects
+    period: 2026–now
+    public: true
+    note: "Undergrad in CS/EE at Stanford University"
