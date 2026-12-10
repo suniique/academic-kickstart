@@ -9,10 +9,13 @@ Reviewed September 15, 2026. Edit `data/author_links.yaml` to maintain links for
 - **Pengyu Che (CVPR 2019):** no confidently matched personal homepage or LinkedIn profile found.
 - **Wenxiang Yang (CVPRW 2018):** name corrected with Tao's confirmation, consistent with the [official proceedings](https://openaccess.thecvf.com/content_cvpr_2018_workshops/w4/html/Sun_Stacked_U-Nets_With_CVPR_2018_paper.html). A homepage/LinkedIn URL is still needed.
 - **Rafał Karp and Enting Liu (CodecMem):** the project page lists both without a link, so they render as plain text.
+- **Minghao Wang (DEFTer):** the project page lists no author links and the name has many namesakes, so it renders as plain text.
 
 Follow-up searches included LinkedIn, paper/project sources, and author affiliations. No verified direct LinkedIn URLs were recovered for Yuxuan Wang, Luca Daniel Sieber, or Pengyu Che. Luca's OpenReview page/API requires browser verification; its LinkedIn destination could not be read. Do not substitute namesake profiles or LinkedIn search/directory pages.
 
 ## Matching sources
+
+- DEFTer authors (checked December 10, 2026): the [DEFTer project page](https://defter-dexhand.github.io/) lists authors without links. [Jianhao Zheng's homepage](https://jianhao-zheng.github.io/) identifies him as a Ph.D. student in the Gradient Spaces Lab at Stanford; Ludovic Righetti and Chen Feng use their NYU Tandon faculty profiles. Jing Zhang, Tao Sun, Iro Armeni, and Shuran Song retain their existing links.
 
 - MOCA authors (checked December 10, 2026): links for Nicolas Dickenmann, Martin JJ. Bucher, and Jing Zhang are taken from the [MOCA project page](https://moca-assembly.github.io/). Tao Sun and Iro Armeni retain their existing links, which match the project page.
 
