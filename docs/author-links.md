@@ -14,6 +14,8 @@ Follow-up searches included LinkedIn, paper/project sources, and author affiliat
 
 ## Matching sources
 
+- MOCA authors (checked December 10, 2026): links for Nicolas Dickenmann, Martin JJ. Bucher, and Jing Zhang are taken from the [MOCA project page](https://moca-assembly.github.io/). Tao Sun and Iro Armeni retain their existing links, which match the project page.
+
 - CodecMem authors (checked December 4, 2026): links for Chao Liu, Julius Berner, Ying Shen, Tianye Li, Amrita Mazumdar, Haithem Turki, Gordon Wetzstein, Shalini De Mello, and Alex Trevithick are taken from the [CodecMem project page](https://research.nvidia.com/labs/amri/projects/codecmem/). Liyuan Zhu, Tao Sun, Shengyu Huang, and Iro Armeni retain their existing links, which match the project page.
 
 - ARC authors (checked October 8, 2026): [Gokul Puthumanaillam](https://gokulp01.github.io/), [Elie Aljalbout](https://eliealjalbout.github.io/), [Moritz Reuss](https://mbreuss.github.io/), [Zhaoshuo Li](https://mli0603.github.io/), [Ankit Goyal](https://imankgoyal.github.io/), and [Jenai Xuning Yang](https://www.xuningyang.com/) use their personal research homepages; [Fabio Ramos](https://research.nvidia.com/person/fabio-ramos) uses his NVIDIA research profile. Tao Sun retains his existing homepage link. Zhaoshuo Li's homepage uses the name Max Zhaoshuo Li, consistent with his [NVIDIA profile](https://research.nvidia.com/person/max-zhaoshuo-li).

@@ -55,6 +55,8 @@ research:
         url: https://rectified-pointflow.github.io/
       - title: Register Any Point
         url: https://register-any-point.github.io/
+      - title: MOCA
+        url: https://moca-assembly.github.io/
   - title: World models for action
     text: Connecting world-action models and vision-language-action models with robot planning, control, and assembly.
     papers:
