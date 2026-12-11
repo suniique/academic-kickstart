@@ -8,12 +8,13 @@
     <section class="section publications-section pub-archive" aria-labelledby="publications-title">
       <div class="section-heading"><h1 id="publications-title" class="pub-title">Publications</h1><a class="section-link" href="https://scholar.google.com/citations?user=x1O-cHYAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
       <p class="publication-note">* Equal contribution</p>
-      {{ range .RegularPages.GroupByDate "2006" }}
-      <div class="publication-year"><h3>{{ .Key }}</h3><div class="year-line"></div></div>
-      {{ $preprints := where .Pages "Params.publication_types" "intersect" (slice "3") }}
-      {{ range (.Pages | complement $preprints) }}{{ partial "homepage/publication.html" . }}{{ end }}
-      {{ range $preprints }}{{ partial "homepage/publication.html" . }}{{ end }}
+      {{/* Same grouping as the homepage: preprints first, by weight then newest first. */}}
+      {{ $preprints := where .RegularPages "Params.publication_types" "intersect" (slice "3") }}
+      {{ with $preprints.ByWeight }}
+      <div class="publication-year"><h3>Preprints</h3><div class="year-line"></div></div>
+      {{ range . }}{{ partial "homepage/publication.html" . }}{{ end }}
       {{ end }}
+      {{ range (.RegularPages | complement $preprints).GroupByDate "2006" }}{{ partial "homepage/publication-year.html" . }}{{ end }}
     </section>
   </main>
   {{ partial "homepage/site-footer.html" . }}

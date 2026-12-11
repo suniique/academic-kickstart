@@ -61,8 +61,15 @@
     <section id="publications" class="section publications-section" aria-labelledby="publications-title">
       <div class="section-heading"><h2 id="publications-title">Publications</h2><a class="section-link" href="https://scholar.google.com/citations?user=x1O-cHYAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
       <p class="publication-note">* Equal contribution</p>
+      {{/* Preprints (publication type 3) get their own group, ordered by front-matter weight, then newest first. */}}
+      {{ $papers := where site.RegularPages "Section" "publication" }}
+      {{ $preprints := where $papers "Params.publication_types" "intersect" (slice "3") }}
+      {{ with $preprints.ByWeight }}
+      <div class="publication-year"><h3>Preprints</h3><div class="year-line"></div></div>
+      {{ range . }}{{ partial "homepage/publication.html" . }}{{ end }}
+      {{ end }}
       {{/* Years before 2022 are folded behind a toggle. */}}
-      {{ $years := (where site.RegularPages "Section" "publication").GroupByDate "2006" }}
+      {{ $years := ($papers | complement $preprints).GroupByDate "2006" }}
       {{ range $years }}{{ if ge (int .Key) 2022 }}{{ partial "homepage/publication-year.html" . }}{{ end }}{{ end }}
       {{ $earlier := slice }}
       {{ range $years }}{{ if lt (int .Key) 2022 }}{{ $earlier = $earlier | append . }}{{ end }}{{ end }}

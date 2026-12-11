@@ -13,6 +13,8 @@ date: "2026-12-10T00:00:00Z"
 publishDate: "2026-12-10T00:00:00Z"
 # 3 = Preprint / Working Paper
 publication_types: ["3"]
+# Position in the homepage Preprints group; unweighted preprints follow, newest first.
+weight: 1
 publication: "Preprint, 2026"
 publication_short: Preprint 2026
 venue_label: Preprint 2026
